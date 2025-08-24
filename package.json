@@ -1,0 +1,31 @@
+{
+  "name": "pack-kintone-plugin-action",
+  "version": "1.0.0",
+  "description": "Pack your kintone plugin on GitHub Actions",
+  "homepage": "https://github.com/macrat/pack-kintone-plugin-action#readme",
+  "bugs": {
+    "url": "https://github.com/macrat/pack-kintone-plugin-action/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/macrat/pack-kintone-plugin-action.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node build.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "@kintone/plugin-packer": "^8.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "esbuild": "^0.25.9",
+    "typescript": "^5.9.2"
+  }
+}

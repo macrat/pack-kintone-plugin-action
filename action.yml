@@ -1,0 +1,19 @@
+name: Pack kintone plugin
+description: Pack your kintone plugin on GitHub Actions.
+branding:
+  icon: package
+  color: yellow
+runs:
+  using: 'node24'
+  main: 'dist/index.js'
+inputs:
+  input:
+    description: Path to the plugin directory.
+    required: true
+  output:
+    description: Path to save the packed plugin zip file.
+    required: true
+    default: 'plugin.zip'
+  ppk:
+    description: Path to the private key file for signing the plugin.
+    required: false
